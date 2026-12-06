@@ -83,7 +83,7 @@ modules:
 
       - type: git
         url: https://gitlab.com/Krafting/PedantiK
-        tag: 1.7.4
-        commit: 225261d300fa6420e5b670f6df8bd977588273ca
+        tag: 1.7.5
+        commit: 3549ba13a0973c2d6615ef0db54bc3b53ce11a53
         x-checker-data: {type: git, tag-pattern: '^([\d.]+)$'}
 
